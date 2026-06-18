@@ -1,0 +1,6 @@
+{
+  "name": "Bank Statement Dashboard",
+  "description": "A dark-themed personal spending and budget analytics dashboard powered by AI-driven statement chunking and categorization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
